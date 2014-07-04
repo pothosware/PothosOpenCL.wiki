@@ -1,4 +1,4 @@
-.. image:: http://www.muycomputer.com/wp-content/uploads/2011/06/AMD_opencl.jpg
+.. image:: http://picocomputing.com/wp-content/uploads/2013/10/OpenCL_Logo.jpg
 
 ---------------------------------------------------------------------
 OpenCL support for Pothos
@@ -8,18 +8,7 @@ This component provides support for using OpenCL in the Pothos framework.
 The OpenClKernel block allows the execution of array-based OpenCl kernels inside a Pothos Topology.
 The block uses the Pothos DMA API to integrate OpenCL allocated buffers with the processing topology.
 
-Block implementation:
-
-* https://github.com/pothosware/pothos-opencl/blob/master/OpenClKernel.cpp
-
-Custom buffer manager:
-
-* https://github.com/pothosware/pothos-opencl/blob/master/OpenClBufferManager.cpp
-
-Example unit tests:
-
-* https://github.com/pothosware/pothos-opencl/blob/master/TestOpenClBlocks.cpp
-
-More in README:
-
-* https://github.com/pothosware/pothos-opencl/blob/master/README.md
+* Block implementation: https://github.com/pothosware/pothos-opencl/blob/master/OpenClKernel.cpp
+* Custom buffer manager: https://github.com/pothosware/pothos-opencl/blob/master/OpenClBufferManager.cpp
+* Example unit tests: https://github.com/pothosware/pothos-opencl/blob/master/TestOpenClBlocks.cpp
+* More in README: https://github.com/pothosware/pothos-opencl/blob/master/README.md

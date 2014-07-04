@@ -1,5 +1,3 @@
-.. image:: http://picocomputing.com/wp-content/uploads/2013/10/OpenCL_Logo.jpg
-
 ---------------------------------------------------------------------
 OpenCL support for Pothos
 ---------------------------------------------------------------------

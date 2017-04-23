@@ -2,6 +2,8 @@
 Pothos OpenCL toolkit
 ---------------------------------------------------------------------
 
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/gr-pothos/images/gr_support_screencap.png
+
 The Pothos OpenCL toolkit is a component of the `Pothos data-flow framework`_.
 This toolkit provides support for using OpenCL processing kernels in the Pothos framework.
 The OpenClKernel block allows the execution of array-based OpenCl kernels inside a Pothos Topology.

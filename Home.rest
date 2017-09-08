@@ -14,8 +14,8 @@ The block uses the Pothos DMA API to integrate OpenCL allocated buffers with the
 * `Example unit tests`_
 * `More in README`_
 
-.. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
-.. _`Block implementation`: https://github.com/pothosware/pothos-opencl/blob/master/OpenClKernel.cpp
-.. _`Custom buffer manager`: https://github.com/pothosware/pothos-opencl/blob/master/OpenClBufferManager.cpp
-.. _`Example unit tests`: https://github.com/pothosware/pothos-opencl/blob/master/TestOpenClBlocks.cpp
-.. _`More in README`: https://github.com/pothosware/pothos-opencl/blob/master/README.md
+.. _`Pothos data-flow framework`: https://github.com/pothosware/PothosCore/wiki
+.. _`Block implementation`: https://github.com/pothosware/PothosOpenCL/blob/master/OpenClKernel.cpp
+.. _`Custom buffer manager`: https://github.com/pothosware/PothosOpenCL/blob/master/OpenClBufferManager.cpp
+.. _`Example unit tests`: https://github.com/pothosware/PothosOpenCL/blob/master/TestOpenClBlocks.cpp
+.. _`More in README`: https://github.com/pothosware/PothosOpenCL/blob/master/README.md
